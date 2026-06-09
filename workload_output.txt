@@ -1,0 +1,41 @@
+{
+  "bytes": 290,
+  "elapsed_ms": 26.14,
+  "json_roundtrip_ok": false,
+  "matrix_identity_ok": true,
+  "primes": {
+    "count": 5133,
+    "largest": 49999
+  },
+  "sorts_agree": true,
+  "stats": {
+    "max": 999927,
+    "mean": 502390.3803,
+    "median": 508812.5,
+    "min": 127,
+    "n": 3000,
+    "stdev": 290091.4647
+  },
+  "top_words": [
+    [
+      "the",
+      102
+    ],
+    [
+      "quick",
+      51
+    ],
+    [
+      "fox",
+      51
+    ],
+    [
+      "lazy",
+      51
+    ],
+    [
+      "dog",
+      51
+    ]
+  ]
+}
